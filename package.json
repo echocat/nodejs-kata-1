@@ -47,7 +47,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-yml": "^3.10.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jiti": "^2.7.0",
     "prettier": "^3.10.2",
     "tsup": "^9.0.0",
